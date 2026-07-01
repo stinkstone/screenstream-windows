@@ -1,0 +1,16 @@
+{
+  "name": "screenstream",
+  "version": "1.0.0",
+  "description": "ScreenStream - Enhanced streaming host based on Sunshine",
+  "homepage": "https://github.com/screenstream/screenstream",
+  "license": "GPL-3.0-only",
+  "dependencies": [
+    "boost",
+    "ffmpeg",
+    "opus",
+    "enet",
+    "curl",
+    "miniupnpc",
+    "nlohmann-json"
+  ]
+}
