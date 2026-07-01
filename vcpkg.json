@@ -5,8 +5,35 @@
   "homepage": "https://github.com/screenstream/screenstream",
   "license": "GPL-3.0-only",
   "dependencies": [
-    "boost",
-    "ffmpeg",
+    {
+      "name": "boost-system",
+      "version>=": "1.83.0"
+    },
+    {
+      "name": "boost-filesystem",
+      "version>=": "1.83.0"
+    },
+    {
+      "name": "boost-log",
+      "version>=": "1.83.0"
+    },
+    {
+      "name": "boost-locale",
+      "version>=": "1.83.0"
+    },
+    {
+      "name": "boost-program-options",
+      "version>=": "1.83.0"
+    },
+    {
+      "name": "boost-iostreams",
+      "version>=": "1.83.0"
+    },
+    {
+      "name": "ffmpeg",
+      "version>=": "6.0",
+      "features": ["avcodec", "avformat", "avutil", "swresample", "swscale"]
+    },
     "opus",
     "enet",
     "curl",
